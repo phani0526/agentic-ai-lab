@@ -1,18 +1,20 @@
 # Week 4 · RAG
 
-Programs follow the Week 4 RAG Study Plan (Study Notes › Week 4). `00` is the warm-up from the RAG Session Guide; `01`–`10` build up to a full pipeline. Programs can share the small corpus in `corpus/`.
+**Order of work (standing rule):** do every **COURSE** row first (slides' demo programs and the course notebooks' exercises, redone here by hand; the notebooks are reference only), then **PLAN** rows, then **EXTRA**. A program is done when it runs and its CHECK AGAINST items hold.
 
-| # | Program | Plan phase | Priority |
-|---|---|---|---|
-| 00 | rag_from_scratch_numpy | warm-up (Session Guide mini-lab) | done |
-| 01 | chunking | 1 Foundations | Must |
-| 02 | tfidf_search | 1 Foundations | Must |
-| 03 | bm25_search | 1 Foundations | Must |
-| 04 | embeddings_search | 1 Foundations | Must |
-| 05 | mini_vector_store | 1 Foundations | Must |
-| 06 | hybrid_rrf | 2 Retrieval quality | Must |
-| 07 | reranking | 2 Retrieval quality | Should |
-| 08 | query_strategies | 2 Retrieval quality | Should |
-| 09 | rag_evaluation | 3 Grounding and evaluation | Must |
-| 10 | complete_rag_pipeline | 5 Integrated build | Must |
-| 11 | langchain_rag (course stack: LangChain, Chroma, HF embeddings, real LLM) | 5 Integrated build | Must |
+| Source | File | Program | Priority | State |
+|---|---|---|---|---|
+| COURSE | `11_langchain_rag.py` | RAG_Basics notebook redone, then the course stack vs your pipeline | Must | stub |
+| PLAN | `01_chunking.py` | Chunking | Must | code |
+| PLAN | `02_tfidf_search.py` | TF-IDF search | Must | code |
+| PLAN | `03_bm25_search.py` | BM25 search | Must | code |
+| PLAN | `04_embeddings_search.py` | Embedding search | Must | code |
+| PLAN | `05_mini_vector_store.py` | Mini vector store | Must | code |
+| PLAN | `06_hybrid_rrf.py` | Hybrid search with RRF | Must | code |
+| PLAN | `07_reranking.py` | Cross-encoder reranking | Should | code |
+| PLAN | `08_query_strategies.py` | Query strategies | Should | code |
+| PLAN | `09_rag_evaluation.py` | Retrieval evaluation | Must | code |
+| PLAN | `10_complete_rag_pipeline.py` | Complete RAG pipeline | Must | stub |
+| OWN | `00_rag_from_scratch_numpy.py` | (own experiment) | — | code |
+
+The Week 4 RAG Study Plan (Study Notes › Week 4) defines PLAN programs 01–10. Shared sample documents go in `corpus/`.

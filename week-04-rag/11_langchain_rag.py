@@ -1,12 +1,15 @@
 """
-Program 11: The same RAG pipeline on the course's production stack
+Program 11: RAG_Basics notebook redone, then the course stack vs your pipeline
 Week 4: Retrieval-Augmented Generation  |  Priority: Must
-(Phase 5 · course notebook RAG_Basics · Week 4 PDF §11)
+SOURCE: COURSE · RAG_Basics.ipynb Parts 1-4 + overall pipeline (do this FIRST, before 01-10)
 
 PROBLEM
 Rebuild program 10 with real tools, then compare it with your hand-built version.
 
 Tasks:
+  0. Reproduce the notebook yourself: Part 1 imports/env, Part 2 indexing (WebBaseLoader on the
+     blog post, 300/50 splitter, all-mpnet-base-v2, Chroma), Part 3 retrieval, Part 4 generation
+     (Gemma 3 4B / Phi-3), then the overall pipeline on the two arXiv papers.
   1. Load real sources: one web page (WebBaseLoader) and one PDF (PyPDFLoader); keep metadata.
   2. Split with RecursiveCharacterTextSplitter.from_tiktoken_encoder (300 / 50).
   3. Embed with HuggingFaceEmbeddings (all-MiniLM-L6-v2, normalize_embeddings=True).

@@ -21,5 +21,6 @@ uv sync
 cp .env.example .env   # add your keys
 
 ## Rules
+- **Course first.** Everything in the course material comes first: concepts, tools, the slides' demo programs and every exercise in the course notebooks. Notebooks are reference only; every exercise is redone by hand here. Then the PLAN programs, then EXTRA. Each week folder's README lists programs in that order (Source: COURSE / PLAN / EXTRA).
 - No graded assignments or course materials in this repo.
 - No secrets: `.env` is git-ignored.
