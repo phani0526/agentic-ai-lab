@@ -13,7 +13,7 @@ My build-in-public lab for a five-month agentic AI journey.
 | `week-01-async-llm-api-calls` | Week 1, 14 Nov | First LLM API calls, retries, model race, SSE parsing, fallbacks, structured output |
 | `week-02-llm-foundations` | Week 2, 21 Nov | Tokenizers, BPE, embeddings, attention, sampling, KV cache, prefill/decode, prompt caching |
 | `week-03-base-model-to-assistant` | Week 3, 30 Nov | Next-token loss, base vs instruct, chat templates, system prompts, prompt injection, ICL, pairwise judge |
-| `week-04-rag` | Week 4, 5 Dec | RAG stages 1–4: chunking, TF-IDF, cosine, kNN |
+| `week-04-rag` | Week 4, 5 Dec | 00 warm-up + 10 programs from the Week 4 RAG Study Plan: chunking, TF-IDF, BM25, embeddings, vector store, hybrid RRF, reranking, query strategies, evaluation, full pipeline |
 | `week-05` … `week-16` | later weeks | Renamed to `week-NN-topic` when the week starts |
 
 ## Setup
