@@ -1,6 +1,6 @@
 """
-Program 03: token-cost-calculator (tool)
-Week 2: transformers and tokenisation  |  Priority: Should
+Program 04: token-cost-calculator (tool)
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Should
 
 PROBLEM
 Estimate the cost of a piece of text across models.

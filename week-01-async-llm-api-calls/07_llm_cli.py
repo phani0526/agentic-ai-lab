@@ -1,6 +1,6 @@
 """
-Program 04: llm-cli (tool)
-Launch weeks A + B: set-up and Python for agents  |  Priority: Should
+Program 07: llm-cli (tool)
+Week 1: AsyncIO and API calls  |  Priority: Should
 
 PROBLEM
 A command-line tool for calling local or hosted models.

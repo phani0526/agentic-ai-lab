@@ -1,6 +1,6 @@
 """
 Program 02: Mini BPE trainer
-Lecture 3: LLM internals  |  Priority: Stretch
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Stretch
 
 PROBLEM
 Learn byte-pair-encoding merges from a small text, then tokenize new words with them.

@@ -1,6 +1,6 @@
 """
-Program 09: Prefill vs decode timer
-Lecture 3: LLM internals  |  Priority: Must
+Program 12: Prefill vs decode timer
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Measure the two phases of inference with streaming.

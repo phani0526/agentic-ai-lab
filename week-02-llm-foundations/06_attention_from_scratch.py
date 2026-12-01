@@ -1,6 +1,6 @@
 """
-Program 04: Attention from scratch (NumPy)
-Lecture 3: LLM internals  |  Priority: Must
+Program 06: Attention from scratch (NumPy)
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Implement attention step by step in NumPy. No API, no loops over tokens.

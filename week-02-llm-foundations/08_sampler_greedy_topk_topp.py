@@ -1,6 +1,6 @@
 """
-Program 06: Sampler: greedy, top-k, top-p
-Lecture 3: LLM internals  |  Priority: Must
+Program 08: Sampler: greedy, top-k, top-p
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Implement three decoding strategies on a probability distribution.

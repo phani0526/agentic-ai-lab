@@ -1,6 +1,6 @@
 """
-Program 08: Temperature API experiment
-Lecture 3: LLM internals  |  Priority: Must
+Program 11: Temperature API experiment
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Send the same prompt to a real model at different temperatures.

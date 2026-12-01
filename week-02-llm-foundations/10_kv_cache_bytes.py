@@ -1,6 +1,6 @@
 """
-Program 02: KV-cache size calculator
-Week 2: transformers and tokenisation  |  Priority: Should
+Program 10: KV-cache size calculator
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Should
 
 PROBLEM
 Connect the KV-cache formula to memory you can observe.

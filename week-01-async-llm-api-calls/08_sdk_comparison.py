@@ -1,6 +1,6 @@
 """
-Program 05: Provider SDK comparison
-Launch weeks A + B: set-up and Python for agents  |  Priority: Stretch
+Program 08: Provider SDK comparison
+Week 1: AsyncIO and API calls  |  Priority: Stretch
 
 PROBLEM
 Make the same call with three provider SDKs.

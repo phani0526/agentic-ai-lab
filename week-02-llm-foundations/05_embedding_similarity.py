@@ -1,6 +1,6 @@
 """
-Program 03: Embedding similarity
-Lecture 3: LLM internals  |  Priority: Should
+Program 05: Embedding similarity
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Should
 
 PROBLEM
 Show how token IDs become vectors, and how vectors capture meaning.

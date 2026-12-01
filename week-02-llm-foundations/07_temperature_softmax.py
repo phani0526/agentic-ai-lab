@@ -1,6 +1,6 @@
 """
-Program 05: Temperature softmax
-Lecture 3: LLM internals  |  Priority: Must
+Program 07: Temperature softmax
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Apply softmax(z / T) for any temperature T.

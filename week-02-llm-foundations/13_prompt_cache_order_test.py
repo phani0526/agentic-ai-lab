@@ -1,6 +1,6 @@
 """
-Program 10: Prompt-cache order test
-Lecture 3: LLM internals  |  Priority: Should
+Program 13: Prompt-cache order test
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Should
 
 PROBLEM
 Show that prompt caching works on prefixes.

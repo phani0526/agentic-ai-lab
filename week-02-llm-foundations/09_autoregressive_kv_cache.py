@@ -1,6 +1,6 @@
 """
-Program 07: Autoregressive loop + KV-cache counter
-Lecture 3: LLM internals  |  Priority: Should
+Program 09: Autoregressive loop + KV-cache counter
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Should
 
 PROBLEM
 Simulate generation and count the work with and without a KV cache.

@@ -1,6 +1,6 @@
 """
 Program 01: Tokenizer explorer
-Lecture 3: LLM internals  |  Priority: Must
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Use tiktoken (cl100k_base) to print the tokens and token IDs for any text.

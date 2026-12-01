@@ -1,6 +1,6 @@
 """
-Program 01: Token counts across languages
-Week 2: transformers and tokenisation  |  Priority: Must
+Program 03: Token counts across languages
+Week 2: Foundations of LLMs (Lecture 3)  |  Priority: Must
 
 PROBLEM
 Measure why the same text costs more in some languages.
