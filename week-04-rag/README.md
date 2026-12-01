@@ -15,3 +15,4 @@ Programs follow the Week 4 RAG Study Plan (Study Notes › Week 4). `00` is the 
 | 08 | query_strategies | 2 Retrieval quality | Should |
 | 09 | rag_evaluation | 3 Grounding and evaluation | Must |
 | 10 | complete_rag_pipeline | 5 Integrated build | Must |
+| 11 | langchain_rag (course stack: LangChain, Chroma, HF embeddings, real LLM) | 5 Integrated build | Must |
